@@ -3,7 +3,7 @@ const { createApp, ref, reactive, computed, onMounted, onUnmounted } =
       const config = window.PRAISE_CONFIG || {};
       const apiBaseUrl = String(
         config.apiBaseUrl ||
-          "https://m01141132-after-school-toot.onrender.com",
+          "https://m001234567-after-school-toot.onrender.com",
       ).replace(/\/$/, "");
       const useMockData = config.useMockData === true;
       const subjectImagePaths = Object.freeze({
